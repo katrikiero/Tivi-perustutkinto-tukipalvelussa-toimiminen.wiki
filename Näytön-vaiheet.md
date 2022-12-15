@@ -8,34 +8,33 @@
 
 ## Tarkempi kuvaus ja ohjelinkkejä:
 
-1. Palvelinympäristön suunnittelu ja dokumentointi
+Palvelinympäristön suunnittelu ja dokumentointi
 
-2. Linux Ubuntu serverin asennus
+Linux Ubuntu serverin asennus
 
-3. Apache web serverin asennus
-([name based virtual hosting] (https://httpd.apache.org/docs/2.4/vhosts/name-based.html)) ([shared web hosting](https://en.wikipedia.org/wiki/Shared_web_hosting_service))
+Apache web serverin asennus
+Palvelin tarjoaa HTTP-palvelua (HTTP-service). ([name based virtual hosting] (https://httpd.apache.org/docs/2.4/vhosts/name-based.html)) ([shared web hosting](https://en.wikipedia.org/wiki/Shared_web_hosting_service))
 
-3. MySQL-tietokanta
+MySQL-tietokanta
 
-4. PHP
+PHP
 
-5. DNS, DHCP
+DNS, DHCP
 [Ohjeita](https://www.studypool.com/documents/10223019/installation-and-configuration-of-dns-dhcp-and-apache-server)
 
-6. HTTP service (palvelin tarjoaa HTTP-palvelua)
+SSH-yhteys serveriin
+[Ohjeita](https://wiki.ubuntu-fi.org/ssh-palvelin)
 
-7. SSH-yhteys serveriin
+Firewall
 
-8. Firewall
+Varmistukset ja palautukset - palautuksen käyttö (käytettävyyden ylläpito)
 
-9. Varmistukset ja palautukset - palautuksen käyttö (käytettävyyden ylläpito)
+Mahdolliset uhat, tietoturva ja ongelmatilanteiden kartoitus
 
-10. Mahdolliset uhat, tietoturva ja ongelmatilanteiden kartoitus
+Asiakastilit
 
-11. Asiakastilit
+Asiakaspalvelu ja tiketti-järjestelmä
 
-12. Asiakaspalvelu ja tiketti-järjestelmä
+Serverin levytilan käyttö
 
-13. Serverin levytilan käyttö
-
-14. Webbipalvelun testaus, kloonaus/sandbox
+Webbipalvelun testaus, kloonaus/sandbox
