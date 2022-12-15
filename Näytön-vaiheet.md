@@ -1,6 +1,7 @@
 ## Näyttöön liittyvät aiheet:
 
-* Apache SQL serveri
+* Ubuntu palvelin
+* Apache SQL palvelin
 * hakemistot verkkosivuja varten
 * tietoturva
 * asiakastuki
