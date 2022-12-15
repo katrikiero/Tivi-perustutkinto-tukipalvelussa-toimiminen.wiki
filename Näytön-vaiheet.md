@@ -87,13 +87,14 @@ SSH-keyn avulla voidaan parantaa tietoturvaa ja käyttää avainta sekä turvala
 
 [Getting started with SSH-Key Management](https://youtu.be/GxRu35fy-oY)
 
-### Firewall
+### Firewall, tietoturva
 
-Miten pitää ottaa huomioon?
+[How to secure a LAMP stack](https://www.linode.com/docs/guides/securing-your-lamp-stack/)
 
-Varmistukset ja palautukset - palautuksen käyttö (käytettävyyden ylläpito)
+### Varmistukset ja palautukset
 
-Mahdolliset uhat, tietoturva ja ongelmatilanteiden kartoitus
+Varmistuksen ottaminen ja palautuksen käyttö (käytettävyyden ylläpito)
+
 
 Asiakastilit
 
