@@ -1,10 +1,20 @@
-## Näyttöön liittyvät aiheet:
+## Apache Web server -palvelun asennus, asiakastilit, tietoturva
 
-* Ubuntu palvelin
-* Apache SQL palvelin
-* hakemistot verkkosivuja varten
-* tietoturva
-* asiakastuki
+* Ubuntu LAMP- palvelimen asennus VMware workstation -ohjelmalla.
+
+* Apache -palvelimen asennus.
+
+* MySQL:n asennus.
+
+* PHP:n asennus
+
+* Hakemistot verkkosivuja varten (namebased)
+
+* Tietoturva (portit, TLS/SSL, HTTPS, SSH)
+
+* Asiakastuki, tikettijärjestelmä
+
+* Kaikkiin vaiheisiin liittyvä tietoturva
 
 ## Tarkempi kuvaus ja ohjelinkkejä:
 
