@@ -1,4 +1,4 @@
-## Apache Web server -palvelun asennus, asiakastilit, tietoturva
+## Apache Web server -palvelun asennus
 
 * Ubuntu LAMP- palvelimen asennus VMware workstation -ohjelmalla.
 
@@ -64,9 +64,14 @@ Palvelin tarjoaa HTTP-palvelua (HTTP-service).
 
 ### MySQL-tietokanta
 
-PHP
+### PHP
 
-DNS, DHCP
+Verkkosivut käyttävät usein php:tä, esim. wordpress.
+
+[How to configure PHP](https://youtu.be/Z1nFb4kvuJk)
+
+### DNS, DHCP
+
 [Ohjeita](https://www.studypool.com/documents/10223019/installation-and-configuration-of-dns-dhcp-and-apache-server)
 
 ### SSH-yhteys serveriin
@@ -105,11 +110,18 @@ SSH-keyn avulla voidaan parantaa tietoturvaa ja käyttää avainta sekä turvala
 
 Varmistuksen ottaminen ja palautuksen käyttö (käytettävyyden ylläpito)
 
+### Asiakastilit
 
-Asiakastilit
+Hakemistojen luonti ja tilien konfigurointi serverille.
 
-Asiakaspalvelu ja tiketti-järjestelmä
+### Asiakaspalvelu ja tiketti-järjestelmä
 
-Serverin levytilan käyttö
+OSticket?
 
-Webbipalvelun testaus, kloonaus/sandbox
+### Serverin levytilan käyttö
+
+Vähäisen levytilan hälytys, sähköpostilaatikoiden koko...
+
+## Webbipalvelun kloonaus/testaus
+
+Lokaali asennus koneelle päivitysten testaus varten.
