@@ -1,1 +1,7 @@
-jotain
+Wiki
+
+[Home](https://github.com/katrikiero/Tivi-perustutkinto-tukipalvelussa-toimiminen/wiki)
+
+Näytön dokumentointi
+
+[1 Ubuntu serverin asennus](https://github.com/katrikiero/Tivi-perustutkinto-tukipalvelussa-toimiminen/wiki/1-Ubuntu-serverin-asennus)
