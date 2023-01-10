@@ -1,20 +1,20 @@
 ## Apache Web server -palvelun asennus
 
-* Ubuntu LAMP- palvelimen asennus VMware workstation -ohjelmalla.
+1. Ubuntu LAMP- palvelimen asennus VMware workstation -ohjelmalla.
 
-* Apache -palvelimen asennus.
+1. Apache -palvelimen asennus.
 
-* MySQL:n asennus.
+1. MySQL:n asennus.
 
-* PHP:n asennus
+1. PHP:n asennus
 
-* Hakemistot verkkosivuja varten (namebased)
+1. Hakemistot verkkosivuja varten (namebased)
 
-* Tietoturva (portit, TLS/SSL, HTTPS, SSH)
+1. Tietoturva (portit, TLS/SSL, HTTPS, SSH)
 
-* Asiakastuki, tikettijärjestelmä
+1. Asiakastuki, tikettijärjestelmä
 
-* Kaikkiin vaiheisiin liittyvä tietoturva
+1. Kaikkiin vaiheisiin liittyvä tietoturva
 
 ## Tarkempi kuvaus ja ohjelinkkejä:
 
