@@ -10,7 +10,7 @@ This wiki contains notes, practice, and documentation for my Technical support s
 
 I´ll be installing a SQL Apache web server as a proof for my degree.
 
-My goal is to understand how web servers work and what facilities to host secure web services.
+My goal is to understand how the web servers work and what facilities is needed to host a secure web services.
 
 <img width="723" alt="Installing SQL Apache web server / @katrikiero" src="https://user-images.githubusercontent.com/111054270/211545369-b473bf81-f898-4105-8918-f0fabfa816ff.png">
 
