@@ -8,4 +8,4 @@
 
 **Näytön muistiinpanoja**
 
-[Näytön vaiheet ja ohjeita](Näytön vaiheet ja ohjeita)
+[Näytön vaiheet ja ohjeita](https://github.com/katrikiero/Tivi-perustutkinto-tukipalvelussa-toimiminen/wiki/Näytön-vaiheet-ja-ohjeita)
