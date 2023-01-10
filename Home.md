@@ -2,4 +2,5 @@ Tässä wikissä ovat Teknisessä tukipalvelussa toimiminen -näytön muistiinpa
 
 Näyttönä asennan SQL Apache Web -palvelimen.
 
-<img width="955" alt="image" src="https://user-images.githubusercontent.com/111054270/211541141-4100ea13-03fc-4e91-8285-449492b1aed4.png">
+<img width="722" alt="image" src="https://user-images.githubusercontent.com/111054270/211541499-05c568a1-89b5-41cf-beb3-bd6dfd17159e.png">
+
