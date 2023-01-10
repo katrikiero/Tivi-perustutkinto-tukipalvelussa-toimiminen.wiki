@@ -12,5 +12,5 @@ I´ll be installing a SQL Apache web server as a proof for my degree.
 
 My goal is to understand how web servers work and what facilities to host secure web services.
 
-<img width="722" alt="image" src="https://user-images.githubusercontent.com/111054270/211541499-05c568a1-89b5-41cf-beb3-bd6dfd17159e.png" alt=SQL Apache web server / Katri Kiero>
+<img width="722" alt="image" src="https://user-images.githubusercontent.com/111054270/211541499-05c568a1-89b5-41cf-beb3-bd6dfd17159e.png" | alt=SQL Apache web server / Katri Kiero>
 
