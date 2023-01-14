@@ -1,6 +1,6 @@
 ## Ubuntu palvelimen asennus
 
-1. Ubuntu palvelin asennetaan UTM Virtual machines -ohjelmistolla Macbook M1-koneelle, jolla on käytössä masOS Ventura.
+1. Ubuntu palvelin asennetaan UTM Virtual machines -ohjelmistolla Macbook M1-koneelle, jolla on käytössä macOS Ventura.
 
 1. Asenna UTM App storesta (onnistuu myös lataamalla asennuspaketti).
 
