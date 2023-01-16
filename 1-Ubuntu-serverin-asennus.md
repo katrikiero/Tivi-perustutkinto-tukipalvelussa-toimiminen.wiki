@@ -1,6 +1,6 @@
 ## Ubuntu palvelimen asennus
 
-1. Ubuntu palvelin asennetaan UTM Virtual machines -ohjelmistolla Macbook M1-koneelle, jolla on käytössä macOS Ventura.
+Ubuntu palvelin asennetaan UTM Virtual machines -ohjelmistolla Macbook M1-koneelle, jolla on käytössä macOS Ventura.
 
 1. Asenna UTM App storesta (onnistuu myös lataamalla asennuspaketti).
 
@@ -14,11 +14,12 @@
 
 1. Asenna GUI (Graphical user interface)
 
+1. Kirjaudu sisään roottina `sudo su`, jotta pystyt luomaan käyttäjän. Lisää käyttäjä `add user` ja anna hänelle sudo oikeudet `usermod -aG sudo username`. Kirjaudu sisään uutena käyttäjänä ja testaa oikeuksia.
+
 1. Avaa ja tarkista SSH-yhteys `sudo service ssh status` Pitää olla "active (running)". Kuuntelee porttia 22.
 
-1. 
+Asennuksen aikana on myös luotu käyttäjä, jolla on sudo oikeudet (normaali käyttäjä sudo oikeuksin, ns. non-root user). Varmista aina, että ET ole root:na sisällä.
 
-Varmista, että on käyttäjä, jolla ei ole root-oikeuksia -> jos ei ole, niin luo sellainen. Parantaa tietoturvaa -> asennuksessa luotu käyttäjä, jolla oikeudet 1000, joka on normaali käyttäjä sudo oikeuksin (non-root user)
-JÄIN tähän ja ohjeita [täällä](https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu-20-04)
+### Linkkejä ohjeisiin, joita käytin apuna:
 
 [Install Ubuntu on Mac ARM1 with UTM](https://youtu.be/MVLbb1aMk24)
