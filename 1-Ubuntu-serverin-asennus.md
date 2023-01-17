@@ -18,9 +18,9 @@ Ubuntu palvelin asennetaan UTM Virtual machines -ohjelmistolla Macbook M1-koneel
 
 1. Tarkista, että verkko toimii `dig @1.1.1.1 duckduckgo.com`. Jos antaa vastauksen, verkko toimii.
 
-1. Katso palomuurin status `sudo ufw status`. Jos olet ottanut asennuksen yhteydessä käyttöön SSH:n, on palomuurikin aktiivinen "Status:active". Palomuuri sallii liikenteen porttiin 22.
+1. Katso palomuurin status `sudo ufw status`. Jos olet ottanut asennuksen yhteydessä käyttöön SSH:n, on palomuurikin yleensä aktiivinen "Status:active".
 
-1. Tarkista palomuurin astukset `sudo ufw status verbose`. "Default: deny (incoming)" tarkoittaa, että sisääntulevat yhteydet on kielletty. Muuta se 
+1. Tarkista palomuurin asetukset `sudo ufw status verbose`. "Default: deny (incoming)" tarkoittaa, että sisääntulevat yhteydet on kielletty. Palomuurin on sallittava sisääntulevat porttiin 22 (tai muuhun määrittelemääsi), joten salli sisääntulevat `sudo ufw allow ssh`.
 
 1. Tarkista mitä logeja näkyy SSH-yhteydelle ja rajaa ne grep-toiminnolla vain sshd:n `sudo grep sshd /var/log/auth.log` Tein tämän, koska ssh-yhteys antoi errorin "timed out", eikä yhdistänyt palvelimeen.
 
@@ -33,4 +33,6 @@ Ubuntu palvelin asennetaan UTM Virtual machines -ohjelmistolla Macbook M1-koneel
 [Firewall Ubuntu.com](https://ubuntu.com/server/docs/security-firewall)
 
 [How To Set Up a Firewall with UFW on Ubuntu 20.04](https://www.digitalocean.com/community/tutorials/how-to-set-up-a-firewall-with-ufw-on-ubuntu-20-04)
+
+[SSH Port](https://www.ssh.com/academy/ssh/port)
 
