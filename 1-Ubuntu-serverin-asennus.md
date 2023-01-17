@@ -34,10 +34,10 @@ Ubuntu palvelin asennetaan UTM Virtual machines -ohjelmistolla Macbook M1-koneel
 
 [How To Set Up a Firewall with UFW on Ubuntu 20.04](https://www.digitalocean.com/community/tutorials/how-to-set-up-a-firewall-with-ufw-on-ubuntu-20-04)
 
-[SSH Port](https://www.ssh.com/academy/ssh/port)
-
-[How to SSH on Mac](https://www.servermania.com/kb/articles/ssh-mac/)
-
 [How to Open/Allow incoming firewall port on Ubuntu 22.04 Jammy Jellyfish](https://linuxconfig.org/how-to-open-allow-incoming-firewall-port-on-ubuntu-22-04-jammy-jellyfish)
 
 [How to Install and Use UFW Firewall on Linux](https://linuxconfig.org/how-to-install-and-use-ufw-firewall-on-linux)
+
+[SSH Port](https://www.ssh.com/academy/ssh/port)
+
+[How to SSH on Mac](https://www.servermania.com/kb/articles/ssh-mac/)
