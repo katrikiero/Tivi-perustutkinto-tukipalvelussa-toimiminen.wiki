@@ -20,7 +20,11 @@ Ubuntu palvelin asennetaan UTM Virtual machines -ohjelmistolla Macbook M1-koneel
 
 1. Katso palomuurin status `sudo ufw status`. Palomuurin pitäisi olla aktiivinen "Status:active".
 
-1. Tarkista palomuurin asetukset `sudo ufw status verbose`. "Default: deny (incoming)" tarkoittaa, että sisääntulevat yhteydet on kielletty. Palomuurin on sallittava sisääntulevat porttiin 22 (tai muuhun määrittelemääsi), joten salli sisääntulevat `sudo ufw allow ssh` SEN JÄLKEEN, kun olet ensin asettanut .
+1. Tarkista palomuurin asetukset `sudo ufw status verbose`. "Default: deny (incoming)" tarkoittaa, että sisääntulevat yhteydet on kielletty. Palomuurin on sallittava sisääntulevat porttiin 22 (tai muuhun määrittelemääsi), joten salli sisääntulevat `sudo ufw allow ssh` SEN JÄLKEEN, kun olet ensin asettanut SSH -keyt ja muut asetukset.
+
+1. Luo SSH-keyt macbookilla `ssh-keygen -t rsa`, tallenna oletustiedostoon i_rsa ja id_rsa.pub ja luo passphrase.
+
+1. Kopio public key macilta `cat /Users/user_name/.ssh/id_rsa.pub` Ubuntu palvelimelle avaamalla `cd .ssh` -> `ls` -> `nano authorized_keys`. Tallenna public key authorized_keys tiedostoon. Tämän voi tehdä myös [toisella tavalla](https://www.ssh.com/academy/ssh/copy-id)
 
 1. Tarkista mitä logeja näkyy SSH-yhteydelle ja rajaa ne grep-toiminnolla vain sshd:n `sudo grep sshd /var/log/auth.log` Tein tämän, koska ssh-yhteys antoi errorin "timed out", eikä yhdistänyt palvelimeen.
 
