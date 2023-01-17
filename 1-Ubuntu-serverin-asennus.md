@@ -18,15 +18,15 @@ Ubuntu palvelin asennetaan UTM Virtual machines -ohjelmistolla Macbook M1-koneel
 
 1. Tarkista, että verkko toimii `dig @1.1.1.1 duckduckgo.com`. Jos antaa vastauksen, verkko toimii.
 
-1. Katso palomuurin status `sudo ufw status`. Jos olet ottanut asennuksen yhteydessä käyttöön SSH:n, on palomuurikin yleensä aktiivinen "Status:active".
+1. Katso palomuurin status `sudo ufw status`. Palomuurin pitäisi olla aktiivinen "Status:active".
 
-1. Tarkista palomuurin asetukset `sudo ufw status verbose`. "Default: deny (incoming)" tarkoittaa, että sisääntulevat yhteydet on kielletty. Palomuurin on sallittava sisääntulevat porttiin 22 (tai muuhun määrittelemääsi), joten salli sisääntulevat `sudo ufw allow ssh`.
+1. Tarkista palomuurin asetukset `sudo ufw status verbose`. "Default: deny (incoming)" tarkoittaa, että sisääntulevat yhteydet on kielletty. Palomuurin on sallittava sisääntulevat porttiin 22 (tai muuhun määrittelemääsi), joten salli sisääntulevat `sudo ufw allow ssh` SEN JÄLKEEN, kun olet ensin asettanut .
 
 1. Tarkista mitä logeja näkyy SSH-yhteydelle ja rajaa ne grep-toiminnolla vain sshd:n `sudo grep sshd /var/log/auth.log` Tein tämän, koska ssh-yhteys antoi errorin "timed out", eikä yhdistänyt palvelimeen.
 
 
 
-### Linkkejä käytettyihin ohjeisiin:
+### Linkkejä käyttämiini ohjeisiin:
 
 [Install Ubuntu on Mac ARM1 with UTM](https://youtu.be/MVLbb1aMk24)
 
@@ -36,3 +36,8 @@ Ubuntu palvelin asennetaan UTM Virtual machines -ohjelmistolla Macbook M1-koneel
 
 [SSH Port](https://www.ssh.com/academy/ssh/port)
 
+[How to SSH on Mac](https://www.servermania.com/kb/articles/ssh-mac/)
+
+[How to Open/Allow incoming firewall port on Ubuntu 22.04 Jammy Jellyfish](https://linuxconfig.org/how-to-open-allow-incoming-firewall-port-on-ubuntu-22-04-jammy-jellyfish)
+
+[How to Install and Use UFW Firewall on Linux](https://linuxconfig.org/how-to-install-and-use-ufw-firewall-on-linux)
