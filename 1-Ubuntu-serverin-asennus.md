@@ -24,7 +24,7 @@ Ubuntu palvelin asennetaan UTM Virtual machines -ohjelmistolla Macbook M1-koneel
 
 1. Luo SSH-keyt macbookilla `ssh-keygen -t rsa`, tallenna oletustiedostoon i_rsa ja id_rsa.pub ja luo passphrase.
 
-1. Kopio public key macilta `cat /Users/user_name/.ssh/id_rsa.pub` Ubuntu palvelimelle avaamalla `cd .ssh` -> `ls` -> `nano authorized_keys`. Tallenna public key authorized_keys tiedostoon. Tämän voi tehdä myös [toisella tavalla](https://www.ssh.com/academy/ssh/copy-id)
+1. Kopioi public key macilta `cat /Users/user_name/.ssh/id_rsa.pub` Ubuntu palvelimelle avaamalla `cd .ssh` -> `ls` -> `nano authorized_keys`. Tallenna public key authorized_keys tiedostoon. Tämän voi tehdä myös [toisella tavalla](https://www.ssh.com/academy/ssh/copy-id)
 
 1. Tarkista mitä logeja näkyy SSH-yhteydelle ja rajaa ne grep-toiminnolla vain sshd:n `sudo grep sshd /var/log/auth.log` Tein tämän, koska ssh-yhteys antoi errorin "timed out", eikä yhdistänyt palvelimeen.
 
@@ -45,3 +45,5 @@ Ubuntu palvelin asennetaan UTM Virtual machines -ohjelmistolla Macbook M1-koneel
 [SSH Port](https://www.ssh.com/academy/ssh/port)
 
 [How to SSH on Mac](https://www.servermania.com/kb/articles/ssh-mac/)
+
+[SSH Copy ID for Copying SSH Keys to Servers](https://www.ssh.com/academy/ssh/copy-id)
