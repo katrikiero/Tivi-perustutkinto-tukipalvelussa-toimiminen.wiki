@@ -14,12 +14,23 @@ Ubuntu palvelin asennetaan UTM Virtual machines -ohjelmistolla Macbook M1-koneel
 
 1. Asenna GUI (Graphical user interface)
 
-1. Kirjaudu sisään roottina `sudo su`, jotta pystyt luomaan käyttäjän. Lisää käyttäjä `add user` ja anna hänelle sudo oikeudet `usermod -aG sudo username`. Kirjaudu sisään uutena käyttäjänä ja testaa oikeuksia.
-
 1. Avaa ja tarkista SSH-yhteys `sudo service ssh status` Pitää olla "active (running)". Kuuntelee porttia 22.
 
-Asennuksen aikana on myös luotu käyttäjä, jolla on sudo oikeudet (normaali käyttäjä sudo oikeuksin, ns. non-root user). Varmista aina, että ET ole root:na sisällä.
+1. Tarkista, että verkko toimii `dig @1.1.1.1 duckduckgo.com`. Jos antaa vastauksen, verkko toimii.
 
-### Linkkejä ohjeisiin, joita käytin apuna:
+1. Katso palomuurin status `sudo ufw status`. Jos olet ottanut asennuksen yhteydessä käyttöön SSH:n, on palomuurikin aktiivinen "Status:active". Palomuuri sallii liikenteen porttiin 22.
+
+1. Tarkista palomuurin astukset `sudo ufw status verbose`. "Default: deny (incoming)" tarkoittaa, että sisääntulevat yhteydet on kielletty. Muuta se 
+
+1. Tarkista mitä logeja näkyy SSH-yhteydelle ja rajaa ne grep-toiminnolla vain sshd:n `sudo grep sshd /var/log/auth.log` Tein tämän, koska ssh-yhteys antoi errorin "timed out", eikä yhdistänyt palvelimeen.
+
+
+
+### Linkkejä käytettyihin ohjeisiin:
 
 [Install Ubuntu on Mac ARM1 with UTM](https://youtu.be/MVLbb1aMk24)
+
+[Firewall Ubuntu.com](https://ubuntu.com/server/docs/security-firewall)
+
+[How To Set Up a Firewall with UFW on Ubuntu 20.04](https://www.digitalocean.com/community/tutorials/how-to-set-up-a-firewall-with-ufw-on-ubuntu-20-04)
+
