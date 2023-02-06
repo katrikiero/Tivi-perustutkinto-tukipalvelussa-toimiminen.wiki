@@ -4,7 +4,7 @@
 
 **Näytön dokumentointi**
 
-[1 Ubuntu serverin asennus](https://github.com/katrikiero/Tivi-perustutkinto-tukipalvelussa-toimiminen/wiki/1-Ubuntu-serverin-asennus)
+[1 Ubuntu palvelimen asennus](https://github.com/katrikiero/Tivi-perustutkinto-tukipalvelussa-toimiminen/wiki/1-Ubuntu-palvelimen-asennus)
 
 **Näytön muistiinpanoja**
 
