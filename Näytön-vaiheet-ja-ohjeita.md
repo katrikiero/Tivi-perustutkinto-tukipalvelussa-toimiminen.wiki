@@ -4,11 +4,11 @@
 
 1. Apache -palvelimen asennus.
 
+1. Hakemisto verkkosivuja varten (namebased)
+
 1. MySQL:n asennus.
 
 1. PHP:n asennus
-
-1. Hakemistot verkkosivuja varten (namebased)
 
 1. Tietoturva (portit, TLS/SSL, HTTPS, SSH)
 
