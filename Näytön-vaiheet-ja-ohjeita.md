@@ -10,7 +10,9 @@
 
 1. PHP:n asennus
 
-1. Tietoturva (portit, TLS/SSL, HTTPS, SSH)
+1. Tietoturva (portit, TLS/SSL, HTTPS)
+
+1. Varmistus
 
 1. Asiakastuki, tikettijärjestelmä
 
