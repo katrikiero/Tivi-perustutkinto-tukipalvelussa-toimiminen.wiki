@@ -26,11 +26,9 @@ Ubuntu palvelin asennetaan UTM Virtual machines -ohjelmistolla Macbook M1-koneel
 
 1. Tarkista palomuurin asetukset `sudo ufw status verbose`. "Default: deny (incoming)" tarkoittaa, että sisääntulevat yhteydet on kielletty, niinkuin pitääkin. Palomuurin on sallittava sisääntulevat porttiin 22 (tai muuhun määrittelemääsi), joten salli sisääntulevat `sudo ufw allow ssh`.
 
-
-
-
 1. Tarkista mitä logeja näkyy SSH-yhteydelle ja rajaa ne grep-toiminnolla vain sshd:n `sudo grep sshd /var/log/auth.log` Tein tämän, koska ssh-yhteys antoi errorin "timed out", eikä yhdistänyt palvelimeen.
 
+<img width="427" alt="image" src="https://github.com/katrikiero/Tivi-perustutkinto-tukipalvelussa-toimiminen/assets/111054270/b92f8b7e-f341-47e8-a730-9c439aaa6139">
 
 
 ### Linkkejä käyttämiini ohjeisiin:
