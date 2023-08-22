@@ -20,7 +20,7 @@ Ubuntu palvelin asennetaan UTM Virtual machines -ohjelmistolla Macbook M1-koneel
 
 1. Luo SSH-keyt macbookilla `cd .ssh` `ssh-keygen -t ed25519 -C kommentti`, tallenna oletustiedostoon tai itse nimeämääsi tiedostoon id_ed25591 ja id_ed25591.pub ja luo passphrase.
 
-1. Kopioi public key macilta `cat /Users/user_name/.ssh/id_ed25591.pub`. Tallenna key Ubuntu palvelimelle avaamalla `cd .ssh` -> `ls` -> `nano authorized_keys`. Tallenna public key authorized_keys tiedostoon. Tämän voi tehdä myös [toisella tavalla](https://www.ssh.com/academy/ssh/copy-id)
+1. Kopioi public key macilta `cat /Users/user_name/.ssh/id_ed25591.pub`. Tallenna key Ubuntu palvelimelle avaamalla `cd .ssh` -> `ls` -> `nano authorized_keys`. Tallenna public key authorized_keys tiedostoon. Tämän voi tehdä myös helpommin [toisella tavalla](https://www.ssh.com/academy/ssh/copy-id) käyttämällä ssh-copy-id komentoa.
 
 1. Katso palvelimen palomuurin status `sudo ufw status`. Palomuurin pitäisi olla aktiivinen "Status:active".
 
