@@ -12,8 +12,7 @@ I´ll be installing a Ubuntu LAMP web server as a proof for my degree. I´ll use
 
 My goal is to understand how the web servers work and what facilities are needed to host a secure web services.
 
-<img width="723" alt="Installing SQL Apache web server / @katrikiero" src="https://user-images.githubusercontent.com/111054270/211545369-b473bf81-f898-4105-8918-f0fabfa816ff.png">
+![Blogipostaus kuvakkeet](https://github.com/katrikiero/Tivi-perustutkinto-tukipalvelussa-toimiminen/assets/111054270/bfca54a1-4512-485b-b90d-82d329603b2b)
 
-<img width="723" alt="Installing Ubuntu LAMP server / @katrikiero" src="https://user-images.githubusercontent.com/111054270/211545369-b473bf81-f898-4105-8918-f0fabfa816ff.png">
 
 
